@@ -1,0 +1,77 @@
+@font-face {
+    font-family: "chinese-rocks";
+    src: url("../fonts/chinese-rocks-free.rg-regular.otf");
+}
+
+@font-face {
+    font-family: "scarfire";
+    src: url("../fonts/Scarfire-Regular.otf");
+}
+
+
+body {
+    display: flex;
+    justify-content: center;
+    background-image: url(../images/wood_background.jpg);
+    
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+}
+
+#content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: min(30vw, 50vw);
+}
+
+.image {
+    width: min(30vw, 450px);
+    aspect-ratio: 1 / 1;
+}
+
+.card {
+    justify-content: center;
+    align-items: center;
+    color: #96b993;
+    text-shadow: 1px 1px 2px #86b981;;
+    padding: 1rem;
+    margin: 1rem;
+    font-family: 'scarfire', Arial, Helvetica, sans-serif;
+    font-size: 2rem;
+}
+
+li {
+    font-family: 'chinese-rocks', Arial, Helvetica, sans-serif;
+    list-style-type: none;
+    margin: 10px;
+}
+
+p {
+    font-family: 'chinese-rocks', Arial, Helvetica, sans-serif;
+    margin: 10px;
+}
+
+button {
+    font-family: 'scarfire', Arial, Helvetica, sans-serif;
+    font-size: 2rem;
+    margin: 1rem;
+    background: none;
+    border: none;
+    color: #85D0CC;
+    text-shadow: 1px 1px 2px #4E9CA8;;
+}
+
+button:hover {
+    color: #d3d5d5;
+    text-shadow: 1px 1px 2px #b0cace;;
+}
